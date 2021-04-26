@@ -18,13 +18,13 @@ QuoraClone - HistoryQuora
 * Logged in users can edit and delete their own questions.
 
 
-## 4. FauxAnswers
+## 4. Answers
 
 * Logged in users can post answers on questions.
 * Logged in users can edit and delete their own answers.
 * All users can view answers on questions.
 
-## 5. FauxUpVotes
+## 5. UpVotes
 
 * Logged in users can upvote questions and answers.
 
