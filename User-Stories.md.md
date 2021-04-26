@@ -36,40 +36,40 @@ Welcome to the QuoraHistoryCloneProject wiki!
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxQuestions.
+    * I can log out of my account and be redirected to a page displaying recent Questions.
       * So that I can easily log out to keep my information secure.
 
-## FauxQuestions
+## Questions
 
-### Create FauxQuestions
+### Create Questions
 
-* As a logged in user, I want to be able to post new FauxQuestion.
+* As a logged in user, I want to be able to post new Question.
   * When I'm on the `/new-question` page:
-    * I can write and submit a new FauxQuestion.
+    * I can write and submit a new Question.
       * So that I can ask a question.
 
-### Viewing FauxQuestion
+### Viewing Question
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxQuestions.
-  * When I'm on the `/fauxquestion` page:
-    * I can view the ten most recently posted FauxQuestions.
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Questions.
+  * When I'm on the `/question` page:
+    * I can view the ten most recently posted Questions.
       * So that I can read the answers other users have posted.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxQuestion and its associated FauxAnswers and FauxUpVotes.
-  * When I'm on the `/fauxquestion/:id` page:
-    * I can view the content of the FauxQuestion, as well as the associated FauxAnswers and FauxUpVotes.
-      * So that I can read and interact with FauxAnswers.
+* As a logged in _or_ logged out user, I want to be able to view a specific Question and its associated Answers and UpVotes.
+  * When I'm on the `/question/:id` page:
+    * I can view the content of the Question, as well as the associated Answers and UpVotes.
+      * So that I can read and interact with Answers.
 
 ### Editing FauxQuestions
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxQuestions I have posted. (.edited)
-      * So that I can fix any errors I make in my FauxQuestions.
+* As a logged in user, I want to be able to edit my Questions by clicking an Edit button associated with the Question anywhere that Questions appears.
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/question` pages:
+    * I can click "Edit" to make permanent changes to Questions I have posted. (.edited)
+      * So that I can fix any errors I make in my Questions.
 
-### Deleting FauxQuestions and FauxQuestions
+### Deleting Questions and Questions
 
-* As a logged in user, I want to be able to delete my FauxQuestions by clicking a Delete button associated with the FauxQuestion anywhere that FauxQuestion appears.
-  * When I'm on the `/fauxquestions`, `/fauxquestions/:id`, or `/users/:id/fauxquestions` pages:
-    * I can click "Delete" to permanently delete a FauxQuestion I have posted.
+* As a logged in user, I want to be able to delete my FauxQuestions by clicking a Delete button associated with the Question anywhere that Question appears.
+  * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
+    * I can click "Delete" to permanently delete a Question I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
