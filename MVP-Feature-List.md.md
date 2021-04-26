@@ -1,39 +1,39 @@
 # MVP List
 
-FauxQuoraClone - HistoryQuora 
+QuoraClone - HistoryQuora 
 
 ## 1. New account creation, log in, log out
 
 * Users can sign up, log in, and log out.
-* Users can't use certain features without logging in (like fauxquestion and fauxanswering posts).
-* Logged in users are directed to their profile page which displays their fauxquestions.
-* Logged out users are directed to a page displaying several recent fauxquestions.
+* Users can't use certain features without logging in (like question and answering posts).
+* Logged in users are directed to their profile page which displays their questions.
+* Logged out users are directed to a page displaying several recent questions.
 * Guests will be able to read questions and answers without the ability to ask questions or answer them.
 
 ## 2. Hosting on Heroku
 
-## 3. FauxQuestions
+## 3. Questions
 
-* Logged in users can post fauxquestions.
-* Logged in users can edit and delete their own fauxquestions.
+* Logged in users can post questions.
+* Logged in users can edit and delete their own questions.
 
 
 ## 4. FauxAnswers
 
-* Logged in users can post fauxanswers on fauxquestions.
-* Logged in users can edit and delete their own fauxanswers.
-* All users can view fauxanswers on fauxquestions.
+* Logged in users can post answers on questions.
+* Logged in users can edit and delete their own answers.
+* All users can view answers on questions.
 
 ## 5. FauxUpVotes
 
-* Logged in users can fauxupvote fauxquestions and fauxanswers.
+* Logged in users can upvote questions and answers.
 
-* All users can see how many users have fauxupvote a fauxquestion or fauxanswer.
+* All users can see how many users have upvote a question or answer.
 
-## 6. FauxTags
+## 6. Tags
 
-* Logged in users can add fauxtags to their fauxquestions.
-* All users can click on fauxtags to view a list of recent fauxquestions that contain that fauxtag.
+* Logged in users can add tags to their questions.
+* All users can click on tags to view a list of recent questions that contain that tag.
 
 ## 7. Production README
 
