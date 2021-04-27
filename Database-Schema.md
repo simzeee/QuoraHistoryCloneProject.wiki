@@ -25,7 +25,7 @@
 | updated-at  | datetime  | not null              |
 
 * `userId` references `users` table
-* `tagId` references `tag` table
+* `tagId` references `tags` table
 
 ## `answers`
 
