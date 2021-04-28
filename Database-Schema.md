@@ -41,7 +41,7 @@
 * `userId` references `users` table
 * `questionId` references `questions` table
 
-## `likes`
+## `upvotes`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
