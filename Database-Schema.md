@@ -2,30 +2,30 @@
 
 ## `users`
 
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| username    | string    | not null, unique          |
-| email       | string    | not null, indexed, unique |
-| password    | string    | not null, unique          |
-| created_at  | datetime  | not null                  |
-| updated-at  | datetime  | not null                  |
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| username       | string    | not null, unique          |
+| email          | string    | not null, indexed, unique |
+| hashedPassword | string    | not null, unique          |
+| created_at     | datetime  | not null                  |
+| updated-at     | datetime  | not null                  |
 
 * index on `email, unique: true`
 
 ## `questions`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| content     | string    | not null              |
-| tagId       | integer   |                       |
-| userId      | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated-at  | datetime  | not null              |
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| content       | string    | not null              |
+| questiontagId | integer   | not null, foreign key |
+| userId        | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+| updated-at    | datetime  | not null              |
 
 * `userId` references `users` table
-* `tagId` references `tags` table
+* `questiontagId` references `questiontags` table
 
 ## `answers`
 
@@ -74,4 +74,3 @@
 
 * `questionId` references `questions` table
 * `tagId` references `tags` table
-
