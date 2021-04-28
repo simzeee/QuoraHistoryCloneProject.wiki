@@ -56,10 +56,22 @@
 * Unique index on `[userId, questionId]`
 * Unique index on `[userId, answerId]`
 
-## `Tags`
+## `tags`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | name          | text      | not null                       |
+
+
+## `questiontags`
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| questionId    | integer   | not null, foreign key          |
+| tagId         | integer   | not null, foreign key          |
+
+* `questionId` references `questions` table
+* `tagId` references `tags` table
 
