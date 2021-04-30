@@ -60,7 +60,7 @@ Welcome to the QuoraHistoryCloneProject wiki!
     * I can view the content of the Question, as well as the associated Answers and UpVotes.
       * So that I can read and interact with Answers.
 
-### Editing FauxQuestions
+### Editing Questions
 
 * As a logged in user, I want to be able to edit my Questions by clicking an Edit button associated with the Question anywhere that Questions appears.
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/question` pages:
@@ -69,7 +69,7 @@ Welcome to the QuoraHistoryCloneProject wiki!
 
 ### Deleting Questions and Questions
 
-* As a logged in user, I want to be able to delete my FauxQuestions by clicking a Delete button associated with the Question anywhere that Question appears.
+* As a logged in user, I want to be able to delete my Questions by clicking a Delete button associated with the Question anywhere that Question appears.
   * When I'm on the `/questions`, `/questions/:id`, or `/users/:id/questions` pages:
     * I can click "Delete" to permanently delete a Question I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
