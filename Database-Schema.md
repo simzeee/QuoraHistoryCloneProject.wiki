@@ -19,7 +19,6 @@
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | content       | string    | not null              |
-| questionTagId | integer   | not null, foreign key |
 | userId        | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
