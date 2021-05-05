@@ -40,6 +40,21 @@
 * `userId` references `users` table
 * `questionId` references `questions` table
 
+## `comments`
+
+| column name   | data type | details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null, primary key |
+| content       | string    | not null              |
+| userId        | integer   | not null, foreign key |
+| answerId     | integer   | not null, foreign key |
+| created_at    | datetime  | not null              |
+| updated-at    | datetime  | not null              |
+
+* `userId` references `users` table
+* `questionId` references `questions` table
+* `answerId` references `answers` table
+
 ## `upvotes`
 
 | column name   | data type | details                        |
@@ -48,10 +63,12 @@
 | userId        | integer   | not null, indexed, foreign key |
 | questionId    | integer   | indexed, foreign key           |
 | answerId      | integer   | indexed, foreign key           |
+| commentId     | integer   | indexed, foreign key           |
 
 * `userId` references `users` table
 * `questionId` references `questions` table
 * `answerId` references `answers` table
+* `commentId` references `answers` table
 * Unique index on `[userId, questionId]`
 * Unique index on `[userId, answerId]`
 
