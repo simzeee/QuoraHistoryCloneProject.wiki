@@ -70,8 +70,7 @@
 * `questionId` references `questions` table
 * `answerId` references `answers` table
 * `commentId` references `answers` table
-* Unique index on `[userId, questionId]`
-* Unique index on `[userId, answerId]`
+
 
 ## `tags`
 
