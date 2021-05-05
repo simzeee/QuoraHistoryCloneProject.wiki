@@ -47,7 +47,8 @@
 | id            | integer   | not null, primary key |
 | content       | string    | not null              |
 | userId        | integer   | not null, foreign key |
-| answerId     | integer   | not null, foreign key |
+| answerId      | integer   | not null, foreign key |
+| questionId    | integer   | not null, foreign key |
 | created_at    | datetime  | not null              |
 | updated-at    | datetime  | not null              |
 
